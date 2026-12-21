@@ -1,50 +1,158 @@
-# Hi, I'm Shravani Malpure 👋
+<div align="center">
 
-**Entry-level Data Analyst** with a foundation in Excel, MIS reporting, Power BI and SQL. I clean, analyze and visualize data to support decisions, and I like turning messy numbers into clear stories.
+<img src="assets/banner.svg" alt="Shravani Malpure, Entry-level Data Analyst" width="100%"/>
 
-🎓 MCA (2024–2026), K. K. Wagh Institute of Engineering Education and Research, Nashik
-📍 Nashik, India
-🔎 Open to entry-level data analyst roles
+### Turning messy data into clear decisions
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-blue)](https://portfolio-site-mu-six-97.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shravani--malpure-0A66C2)](https://linkedin.com/in/shravani-malpure)
-[![Email](https://img.shields.io/badge/Email-shravanimalpure11%40gmail.com-D14836)](mailto:shravanimalpure11@gmail.com)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 
-## 🛠 Skills
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-site-mu-six-97.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shravani-malpure)
+[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanimalpure11@gmail.com)
 
-- **Core tools:** Advanced MS Excel, Power BI, SQL, Google Sheets, MS PowerPoint, MS Outlook
-- **Functional:** Data analysis, data cleaning, MIS reporting, report generation, business analysis, data visualization, dashboard management
-- **Interpersonal:** Analytical thinking, problem-solving, communication, data storytelling, team collaboration
+</div>
 
-## 📊 Featured projects
+---
 
-> **Note:** every project below uses **synthetic / simulated data** that I generated with fixed seeds. Findings show the analysis method on planted patterns, not facts about any real business.
+## 👋 About me
 
-| Project | What it does |
+I'm an **entry-level Data Analyst** from Nashik, India, with a strong foundation in **Excel, MIS reporting, Power BI and SQL**. I clean, analyze and visualize data to support decisions, and I enjoy explaining the story behind the numbers.
+
+- 🎓 MCA (2024–2026), K. K. Wagh Institute of Engineering Education and Research, Nashik
+- 🔎 Open to entry-level data analyst roles
+- 🤝 Interested in meaningful analytical work in fast-paced teams
+
+## 🧰 Skills
+
+| | |
 |---|---|
-| [RetailIQ](https://github.com/Shravani1001/retailiq-sales-analytics) | Retail sales, margin and inventory analytics: SQL star schema, 17 queries, forecast check, Streamlit app, Power BI model and DAX. |
-| [FinSight](https://github.com/Shravani1001/finsight-financial-analytics) | Payment settlement reconciliation: matches transactions, settlements, refunds and bank credits, and ranks mismatches for review. |
-| [OpsPulse](https://github.com/Shravani1001/opspulse-logistics-ops) | Last-mile delivery operations: on-time %, fair carrier comparison, hub capacity, 14 SQL questions, Streamlit dashboard. |
-| [Churn & Retention](https://github.com/Shravani1001/churn-retention-analysis) | Subscription churn: cohort retention, survival curves and a logistic-regression baseline compared with simple benchmarks. |
-| [HR Workforce & Attrition](https://github.com/Shravani1001/hr-workforce-attrition) | Headcount and turnover analytics in DuckDB SQL with a privacy rule (small groups suppressed) and a Power BI blueprint. |
-| [RFM Segmentation](https://github.com/Shravani1001/rfm-customer-segmentation) | Scores customers on recency, frequency and value, names 9 segments and cross-checks them with K-means. |
-| [Marketing ROI & Funnel](https://github.com/Shravani1001/marketing-roi-funnel) | Channel ROI, funnel drop-off and attribution sensitivity in SQL, with an Excel workbook of live formulas. |
-| [Stock Dashboard](https://github.com/Shravani1001/indian-stock-dashboard) | Returns, moving averages, volatility and drawdown for simulated stocks in an interactive HTML dashboard. Not trading advice. |
-| [Excel MIS Reporting](https://github.com/Shravani1001/excel-mis-reporting) | Python tool that builds a formula-driven monthly/weekly Excel MIS workbook (actual vs target) with a reconciliation sheet. |
-| [SQL Business Case Study](https://github.com/Shravani1001/sql-business-case-study) | 18 marketplace business questions in PostgreSQL: CTEs, window functions, cohorts, EXPLAIN and an index benchmark. |
-| [Data Quality & ETL Toolkit](https://github.com/Shravani1001/data-quality-etl-toolkit) | YAML-rule data validation that quarantines bad rows, blocks failing batches and writes an HTML quality report. |
+| **Core tools** | Advanced MS Excel · Power BI · SQL · Google Sheets · MS PowerPoint · MS Outlook |
+| **Functional** | Data analysis · Data cleaning · MIS reporting · Report generation · Business analysis · Data visualization · Dashboard management |
+| **Interpersonal** | Analytical thinking · Problem-solving · Communication · Data storytelling · Team collaboration |
 
-## 📈 Earlier dashboard work
+## 🚀 Featured projects
 
-- **Sales Performance & Profitability Dashboard (Excel, 2026):** revenue, profit and regional performance across 17 European countries, 2,700+ orders.
-- **Mobile Sales Analytics Dashboard (Power BI, 2026):** mobile sales by brand, city, payment method and time across 3,800+ transactions.
+> 🧪 **All projects below use synthetic or simulated data** that I generated with fixed seeds. They demonstrate analysis method on planted patterns, not facts about any real business.
 
-## 🧪 Experience and learning
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Software Engineer Intern (Trainee), Sumago Infotech Pvt. Ltd., Jan–Jun 2026: MERN stack training, database queries and operations.
-- PwC Switzerland (Forage) Power BI job simulation, 2026.
-- Tata Group (Forage) Data Visualisation job simulation, 2026.
+**🛒 [RetailIQ](https://github.com/Shravani1001/retailiq-sales-analytics)**<br>
+Retail sales, margin and inventory analytics with SQL, a Streamlit app and a Power BI model.
 
-## 📫 Get in touch
+</td>
+<td width="50%" valign="top">
 
-Portfolio: https://portfolio-site-mu-six-97.vercel.app/ · LinkedIn: [shravani-malpure](https://linkedin.com/in/shravani-malpure) · Email: shravanimalpure11@gmail.com
+**💳 [FinSight](https://github.com/Shravani1001/finsight-financial-analytics)**<br>
+Payment settlement reconciliation that ranks mismatches for finance review.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🚚 [OpsPulse](https://github.com/Shravani1001/opspulse-logistics-ops)**<br>
+Last-mile delivery ops: on-time %, fair carrier comparison, hub capacity.
+
+</td>
+<td valign="top">
+
+**📉 [Churn & Retention](https://github.com/Shravani1001/churn-retention-analysis)**<br>
+Cohort retention, survival curves and a logistic-regression baseline.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**👥 [HR Workforce & Attrition](https://github.com/Shravani1001/hr-workforce-attrition)**<br>
+Headcount and turnover in DuckDB SQL, with small groups suppressed for privacy.
+
+</td>
+<td valign="top">
+
+**🎯 [RFM Segmentation](https://github.com/Shravani1001/rfm-customer-segmentation)**<br>
+Nine customer segments scored in SQL and cross-checked with K-means.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**📣 [Marketing ROI & Funnel](https://github.com/Shravani1001/marketing-roi-funnel)**<br>
+Channel ROI, funnel drop-off and attribution sensitivity, plus an Excel workbook.
+
+</td>
+<td valign="top">
+
+**📈 [Stock Dashboard](https://github.com/Shravani1001/indian-stock-dashboard)**<br>
+Returns, volatility and drawdown on simulated prices. Not trading advice.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**📑 [Excel MIS Reporting](https://github.com/Shravani1001/excel-mis-reporting)**<br>
+Python tool that builds a formula-driven actual-vs-target Excel MIS workbook.
+
+</td>
+<td valign="top">
+
+**🧮 [SQL Business Case Study](https://github.com/Shravani1001/sql-business-case-study)**<br>
+18 marketplace questions in PostgreSQL: CTEs, window functions, cohorts, EXPLAIN.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**✅ [Data Quality & ETL Toolkit](https://github.com/Shravani1001/data-quality-etl-toolkit)**<br>
+YAML-rule validation that quarantines bad rows and writes an HTML quality report.
+
+</td>
+<td valign="top">
+
+**🌐 [Portfolio site](https://portfolio-site-mu-six-97.vercel.app/)**<br>
+My personal portfolio, live on Vercel.
+
+</td>
+</tr>
+</table>
+
+### 📊 Earlier dashboard work
+- **Sales Performance & Profitability Dashboard** (Advanced Excel, 2026): revenue, profit and regional performance across 17 European countries and 2,700+ orders.
+- **Mobile Sales Analytics Dashboard** (Power BI, 2026): sales by brand, city, payment method and time across 3,800+ transactions.
+
+## 🧑‍💻 Experience and learning
+
+- **Software Engineer Intern (Trainee)**, Sumago Infotech Pvt. Ltd., Jan–Jun 2026: MERN stack training, database queries and operations.
+- **PwC Switzerland (Forage):** Power BI job simulation, 2026.
+- **Tata Group (Forage):** Data Visualisation job simulation, 2026.
+
+## 📈 GitHub stats
+
+<!-- These images load from public services and only show once this profile repo is live on GitHub. -->
+<div align="center">
+
+![Shravani's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shravani1001&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shravani1001&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 📫 Let's connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-site-mu-six-97.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shravani-malpure)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanimalpure11@gmail.com)
+
+*Thanks for stopping by. If you have a data analyst opening, I'd love to hear from you.*
+
+</div>
