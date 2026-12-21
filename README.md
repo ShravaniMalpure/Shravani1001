@@ -20,7 +20,7 @@
 
 ## 👋 About me
 
-I'm an **entry-level Data Analyst** from Nashik, India, with a strong foundation in **Excel, MIS reporting, Power BI and SQL**. I clean, analyze and visualize data to support decisions, and I enjoy explaining the story behind the numbers.
+I'm an **entry-level Data Analyst** from Nashik, India, with a strong foundation in **Excel, Power BI, Python and SQL**. I clean, analyze and visualize data to support decisions, and I enjoy explaining the story behind the numbers.
 
 - 🎓 MCA (2024–2026), K. K. Wagh Institute of Engineering Education and Research, Nashik
 - 🔎 Open to entry-level data analyst roles
