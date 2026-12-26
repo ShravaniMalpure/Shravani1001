@@ -1,8 +1,8 @@
-# GitHub setup for Shravani1001
+# GitHub setup for ShravaniMalpure
 
 ## Profile text
 - **Name:** Shravani Malpure
-- **Bio (160 chars max):** Entry-level Data Analyst | Excel, Power BI, SQL | MIS reporting and dashboards | Open to work
+- **Bio (160 chars max):** Data Analyst | Excel, Power BI, SQL, Python | MIS reporting and dashboards | Open to work
 - **Location:** Nashik, India
 - **Website:** https://portfolio-site-mu-six-97.vercel.app/
 - **Social links:** LinkedIn https://linkedin.com/in/shravani-malpure
@@ -41,7 +41,7 @@ Tip: add the live site URL (https://portfolio-site-mu-six-97.vercel.app/) in por
 
 ## Create the profile README (exact steps)
 1. Go to https://github.com/new
-2. Repository name: **Shravani1001** (must equal your username; GitHub shows "special repository"). Public. Do NOT add README, .gitignore or license.
+2. Repository name: **ShravaniMalpure** (must equal your username; GitHub shows "special repository"). Public. Do NOT add README, .gitignore or license.
 3. Click Create repository.
 4. Open PowerShell and run:
 
@@ -50,7 +50,7 @@ cd "C:\Users\salun\Downloads\Shravani Projects\GitHub-Profile"
 git push -u origin main
 ```
 (Sign in when Git or the browser asks. The branch, identity and remote are already set up and committed.)
-5. Open https://github.com/Shravani1001 and check the README appears. Delete nothing; GITHUB_SETUP.md is a guide and is fine to keep or remove from the repo later.
+5. Open https://github.com/ShravaniMalpure and check the README appears. Delete nothing; GITHUB_SETUP.md is a guide and is fine to keep or remove from the repo later.
 
 ## Paste descriptions into the 12 repos
 For each repo: open it > click the gear icon beside **About** > paste the description and topics from the table > Save. Do this after the repos are pushed (see GITHUB_REPO_PLAN.md).
