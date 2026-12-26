@@ -142,16 +142,6 @@ My personal portfolio, live on Vercel.
 - **PwC Switzerland (Forage):** Power BI job simulation, 2026.
 - **Tata Group (Forage):** Data Visualisation job simulation, 2026.
 
-## 📈 GitHub stats
-
-<!-- These images load from public services and only show once this profile repo is live on GitHub. -->
-<div align="center">
-
-![Shravani's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShravaniMalpure&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShravaniMalpure&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 ## 📫 Let's connect
 
 <div align="center">
